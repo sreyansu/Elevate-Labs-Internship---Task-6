@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Contact Us</h1>
+    <p class="subtitle">Have a question or feedback? Fill out the form below.</p>
+
+    <form id="contactForm" novalidate>
+      <div class="form-group">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your full name" autocomplete="name" />
+        <small class="error" id="nameError" aria-live="polite"></small>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" />
+        <small class="error" id="emailError" aria-live="polite"></small>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" placeholder="How can we help?" rows="6"></textarea>
+        <small class="error" id="messageError" aria-live="polite"></small>
+      </div>
+
+      <button type="submit" class="btn">Send Message</button>
+      <p id="formSuccess" class="success" role="status" aria-live="polite" hidden>
+        Thanks! Your message is valid and has been recorded locally.
+      </p>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
